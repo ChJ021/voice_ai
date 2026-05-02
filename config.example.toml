@@ -1,0 +1,19 @@
+[paths]
+cosyvoice_repo = "./CosyVoice"
+model_dir = "./models/Fun-CosyVoice3-0.5B"
+data_dir = "./data"
+output_dir = "./outputs"
+temp_dir = "./tmp"
+
+[deepseek]
+enabled = false
+api_key = ""
+base_url = "https://api.deepseek.com"
+model = "deepseek-v4-flash"
+
+[generation]
+default_engine = "cosyvoice3"
+default_emotion = "neutral"
+default_pace = "normal"
+default_style_hint = "自然"
+max_segment_chars = 45
